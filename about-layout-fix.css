@@ -1,0 +1,45 @@
+/* Fix About Us section layout - reduce gap and improve alignment */
+.about-content {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 1.5rem !important;
+  align-items: start !important;
+}
+
+.about-image {
+  width: 100% !important;
+  height: auto !important;
+  border-radius: 0.75rem !important;
+  object-fit: cover !important;
+  align-self: start !important;
+}
+
+.about-text {
+  align-self: start !important;
+}
+
+.about-text h3 {
+  font-size: 1.8rem !important;
+  margin-bottom: 1rem !important;
+  color: #2b1a38 !important;
+  font-weight: 600 !important;
+  margin-top: 0 !important;
+}
+
+.about-text p {
+  color: #6f5f79 !important;
+  line-height: 1.8 !important;
+  margin-bottom: 1rem !important;
+}
+
+/* Mobile responsive fix */
+@media (max-width: 768px) {
+  .about-content {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+  
+  .about-text h3 {
+    font-size: 1.4rem !important;
+  }
+}

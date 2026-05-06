@@ -15,8 +15,8 @@ export default function Footer() {
           <section>
             <p className="footer-heading">Get In Touch</p>
             <p>Orchid Villa By Paradise, Habaraduwa, Sri Lanka.</p>
-            <p>Call. +94 77 123 4567</p>
-            <p>Email. booking@orchidvilla.lk</p>
+            <p>Telephone: <a href="tel:+94775444135" style={{color: '#fff', textDecoration: 'none'}}>+94 775 444 135</a></p>
+            <p>Email: <a href="mailto:paradisegloballeisures@gmail.com" style={{color: '#fff', textDecoration: 'none'}}>paradisegloballeisures@gmail.com</a></p>
           </section>
 
           <section>
@@ -48,9 +48,9 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <a href="/">Privacy Policy</a>
-          <a href="/">Terms &amp; Conditions</a>
-          <a href="/">Sitemap</a>
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="/terms-and-conditions">Terms &amp; Conditions</a>
+          <a href="/terms-of-stay">Terms of Stay</a>
           <span>© {new Date().getFullYear()} Orchid Villa By Paradise. All rights reserved.</span>
         </div>
       </div>

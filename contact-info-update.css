@@ -1,0 +1,27 @@
+/* CSS to hide contact info from Comfort and Elegance section */
+.feature-card:nth-child(3) .contact-info {
+  display: none !important;
+}
+
+/* CSS to show contact info in About the Villa section */
+.feature-card:first-child .contact-info {
+  display: block !important;
+  margin-top: 1rem;
+  padding: 1rem;
+  background: rgba(187, 91, 217, 0.1);
+  border-radius: 0.5rem;
+  border: 1px solid rgba(187, 91, 217, 0.2);
+}
+
+.feature-card:first-child .contact-info strong {
+  color: #7a2ca1;
+}
+
+.feature-card:first-child .contact-info a {
+  color: #7a2ca1;
+  text-decoration: none;
+}
+
+.feature-card:first-child .contact-info a:hover {
+  text-decoration: underline;
+}

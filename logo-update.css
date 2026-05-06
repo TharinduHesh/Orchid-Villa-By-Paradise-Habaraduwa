@@ -1,0 +1,4 @@
+/* Logo Update */
+.brand-logo {
+  content: url("/images/logo.png") !important;
+}

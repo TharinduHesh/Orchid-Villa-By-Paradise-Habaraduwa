@@ -24,7 +24,7 @@ export default function Navbar() {
       <div className="container nav-wrap">
         <div className="brand-wrap">
           <Link to="/" className="brand" aria-label="Orchid Villa home">
-            <img src="/images/819698229.jpg" alt="Orchid Villa logo" className="brand-logo" />
+            <img src="/images/logo.png" alt="Orchid Villa logo" className="brand-logo" />
           </Link>
         </div>
         <button
@@ -43,6 +43,9 @@ export default function Navbar() {
           <NavLink to="/" className={navClass} onClick={closeMenus}>
             Overview
           </NavLink>
+          <Link to="/#about" className="nav-link" onClick={closeMenus}>
+            About Us
+          </Link>
           <NavLink to="/rooms" className={navClass} onClick={closeMenus}>
             Accommodation
           </NavLink>

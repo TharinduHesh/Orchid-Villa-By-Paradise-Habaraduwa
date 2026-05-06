@@ -1,0 +1,4 @@
+/* Hide specific image from gallery */
+.gallery-grid img[src*="819698229.jpg"] {
+  display: none !important;
+}
